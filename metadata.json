@@ -1,0 +1,6 @@
+{
+  "name": "E-Aam Bazar",
+  "description": "Premium E-commerce and Agritech Marketplace for high quality mangoes directly from local orchards",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
